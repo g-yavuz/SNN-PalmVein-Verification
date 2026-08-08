@@ -27,16 +27,13 @@ SNN-Palmprint-Recognition/
 ├── docs/          # Research notes, literature review, and system specifications
 ├── notebooks/     # Exploratory data analysis, PyTorch & snnTorch experiments
 └── src/           # Source code for model training, FastAPI service, and desktop UI
+```
 
-🚀 Status & Roadmap
-[x] Project architecture and research hypothesis defined
+## 🚀 Status & Roadmap
 
-[ ] Literature review & dataset acquisition
-
-[ ] Baseline CNN model training (PyTorch)
-
-[ ] SNN model implementation & Rate Coding (snnTorch)
-
-[ ] Benchmark comparison (Accuracy & Energy Efficiency)
-
-[ ] FastAPI microservice & C# UI integration
+* [x] Project architecture and research hypothesis defined
+* [ ] Literature review & dataset acquisition
+* [ ] Baseline CNN model training (PyTorch)
+* [ ] SNN model implementation & Rate Coding (`snnTorch`)
+* [ ] Benchmark comparison (Accuracy & Energy Efficiency)
+* [ ] FastAPI microservice & C# UI integration
