@@ -42,6 +42,7 @@ The repository was started in **August 2026** as *Energy-Efficient Palmprint Rec
 
 | Notebook | Content |
 |---|---|
+| `notebooks/01_fashionmnist.ipynb` | Linear, linear + ReLU and TinyVGG models on FashionMNIST (SGD, lr 0.1, 3 epochs) |
 | `notebooks/02a_pizza_steak_sushi_imagefolder.ipynb` | Small-data training on pizza–steak–sushi with `ImageFolder`, TinyVGG, under- and overfitting |
 | `notebooks/02b_pizza_steak_sushi_custom_dataset.ipynb` | Same task with a hand-written `Dataset` class (paths and labels from the folder structure) |
 | `notebooks/03_oxford_pets.ipynb` | Custom `Dataset` (labels from file names), train/test split with separate transforms, TinyVGG, transfer learning with EfficientNet-B0 |
