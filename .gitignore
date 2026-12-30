@@ -1,0 +1,18 @@
+# datasets and archives
+data/
+*.zip
+*.tar
+*.tar.gz
+
+# model weights
+*.pt
+*.pth
+models/
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
