@@ -42,9 +42,9 @@ The repository was started in **August 2026** as *Energy-Efficient Palmprint Rec
 
 | Notebook | Content |
 |---|---|
-| `notebooks/01_fashionmnist.ipynb` | Linear, linear + ReLU and TinyVGG models on FashionMNIST |
-| `notebooks/02_pizza_steak_sushi.ipynb` | Small-data training, under- and overfitting, custom `Dataset` class |
-| `notebooks/03_oxford_pets.ipynb` | Custom `Dataset` (labels from file names), train/test split with separate transforms, TinyVGG with augmentation, transfer learning with EfficientNet-B0 |
+| `notebooks/02a_pizza_steak_sushi_imagefolder.ipynb` | Small-data training on pizza–steak–sushi with `ImageFolder`, TinyVGG, under- and overfitting |
+| `notebooks/02b_pizza_steak_sushi_custom_dataset.ipynb` | Same task with a hand-written `Dataset` class (paths and labels from the folder structure) |
+| `notebooks/03_oxford_pets.ipynb` | Custom `Dataset` (labels from file names), train/test split with separate transforms, TinyVGG, transfer learning with EfficientNet-B0 |
 
 ▶️ All notebooks run on **Google Colab** (GPU runtime). Datasets are not included; the notebooks download them or read them from the paths noted inside.
 
@@ -55,7 +55,7 @@ The repository was started in **August 2026** as *Energy-Efficient Palmprint Rec
 | Experiment | Best test accuracy |
 |---|---|
 | 👕 FashionMNIST – linear / linear + ReLU / TinyVGG (3 epochs) | 83.43% / 83.99% / 88.57% |
-| 🍕 Pizza–steak–sushi – TinyVGG from scratch (30 epochs) | 57.6% |
+| 🍕 Pizza–steak–sushi – TinyVGG from scratch, `ImageFolder` / custom `Dataset` (30 epochs) | 58.3% / 59.5% |
 | 🐶 Oxford-IIIT Pet – TinyVGG, horizontal flip (64×64, 30 epochs) | 19.5% |
 | 🐱 Oxford-IIIT Pet – TinyVGG, TrivialAugmentWide (64×64, 30 epochs) | 21.5% |
 | 🚀 Oxford-IIIT Pet – EfficientNet-B0, frozen backbone, new head (224×224, 30 epochs) | **90.8%** |
